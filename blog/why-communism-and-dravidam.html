@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/why-communism-and-dravidam.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -49,13 +51,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Society</p>
-        <h1>Why Communism and Dravidam</h1>
-        <p class="lede">Two words get flattened into slogans or insults. That is lazy. <strong>Communism</strong>, at its best, is a demand that people not be reduced to instruments of profit. <strong>Dravidam</strong>, at its best, is a demand that dignity not be rationed by caste, language hierarchy, or priestly authority. This is not a party pamphlet. It is an argument for keeping those demands alive — carefully, with history in view.</p>
-
-        <h2>First: define the words honestly</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Society</p>
+                <h1>Why Communism and Dravidam</h1>
+                <p class="lede">Two words get flattened into slogans or insults. That is lazy. <strong>Communism</strong>, at its best, is a demand that people not be reduced to instruments of profit. <strong>Dravidam</strong>, at its best, is a demand that dignity not be rationed by caste, language hierarchy, or priestly authority. This is not a party pamphlet. It is an argument for keeping those demands alive — carefully, with history in view.</p>
+            </header>
+            <div class="article-body">
+                <h2>First: define the words honestly</h2>
         <p>In classical Marxian thought, communism is not “the government owns everything forever.” It is the horizon of a classless society in which the means of production are socially controlled, wage labour and private appropriation of surplus are overcome, and people contribute according to ability and receive according to need. Stanford’s overview of Marx treats this as an emancipatory project against alienation and exploitation — not a brand name for every authoritarian state that later called itself communist.</p>
         <p>Marx’s early writings obsess over alienation: work that should express human creativity becomes a grind that empties the worker. His later critique of capitalism tracks how profit extraction produces crises, surplus value, and a formal “freedom” that coexists with structural unfreedom for those who must sell labour to survive. You can reject his historical predictions and still keep the diagnostic question: who owns the surplus, and what does that ownership do to human dignity?</p>
         <p>Dravidam, in Tamil political history, is a family of movements: Non-Brahmin assertion, the Justice Party (South Indian Liberal Federation, from 1916), the Self-Respect Movement (founded 1925 by S. Ramanathan and led by E. V. Ramasamy — Periyar), Dravida Kazhagam (1944), and later electoral Dravidian parties. The moral core was <strong>self-respect</strong>: refuse caste humiliation, challenge ritual hierarchy, expand women’s dignity, and treat Tamil / Dravidian identity as a ground for equal belonging — not as a ticket to hate individuals.</p>
@@ -145,12 +150,19 @@
                 <li>Towards a Better Health Care Delivery System: The Tamil Nadu model — <em>PMC</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5112973/" target="_blank" rel="noopener noreferrer">PMC5112973</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>

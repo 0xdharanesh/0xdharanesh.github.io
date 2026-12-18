@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/hair-that-reflects-health.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -49,13 +51,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Body · Mind</p>
-        <h1>Hair That Reflects Health</h1>
-        <p class="lede">Hair is not only vanity. It is a slow dashboard. Follicles listen to sleep debt, stress hormones, inflammation, scalp barrier health, and how you treat the fibre once it emerges. <strong>Good sleep, calmer mental load, and real hydration are hair care</strong> — long before a bottle claims to “repair” anything.</p>
-
-        <h2>How a follicle cycles — and why stress shows up late</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Body · Mind</p>
+                <h1>Hair That Reflects Health</h1>
+                <p class="lede">Hair is not only vanity. It is a slow dashboard. Follicles listen to sleep debt, stress hormones, inflammation, scalp barrier health, and how you treat the fibre once it emerges. <strong>Good sleep, calmer mental load, and real hydration are hair care</strong> — long before a bottle claims to “repair” anything.</p>
+            </header>
+            <div class="article-body">
+                <h2>How a follicle cycles — and why stress shows up late</h2>
         <p>A hair follicle cycles through growth (anagen), regression (catagen), and rest (telogen). On a healthy scalp, most follicles sit in anagen for years. When a large cohort is shoved early into telogen, you get diffuse shedding weeks later — often called telogen effluvium.</p>
         <p>Typical timing matters for sanity:</p>
         <ul>
@@ -143,12 +148,19 @@
                 <li>Insights on Scalp Barrier Condition and Hair Health — <em>J Drugs Dermatol</em>. <a href="https://doi.org/10.36849/jdd.32711" target="_blank" rel="noopener noreferrer">doi:10.36849/jdd.32711</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>

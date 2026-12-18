@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/illness-of-social-media.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -49,13 +51,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Mind</p>
-        <h1>Illness of Social Media</h1>
-        <p class="lede">Social media is not a virus you catch from Wi‑Fi. The illness is a pattern: <strong>compulsive use, comparison, interrupted sleep, and a nervous system trained to chase the next notification</strong>. Research does not say every scroll destroys every person. It does say problematic use tracks with real psychological costs — and the product design is not neutral about that.</p>
-
-        <h2>What the evidence links to heavy / addictive use</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Mind</p>
+                <h1>Illness of Social Media</h1>
+                <p class="lede">Social media is not a virus you catch from Wi‑Fi. The illness is a pattern: <strong>compulsive use, comparison, interrupted sleep, and a nervous system trained to chase the next notification</strong>. Research does not say every scroll destroys every person. It does say problematic use tracks with real psychological costs — and the product design is not neutral about that.</p>
+            </header>
+            <div class="article-body">
+                <h2>What the evidence links to heavy / addictive use</h2>
         <p>These are <strong>correlations</strong> from meta-analyses of mostly cross-sectional surveys — they do not by themselves prove that social media causes the symptoms. Two separate evidence layers matter:</p>
         <h3>Problematic / addiction-style measures (stronger links)</h3>
         <p>A <em>PLOS ONE</em> student meta-analysis (32 studies; n = 26,166) pooled Pearson correlations between social media addiction (SMA) and:</p>
@@ -148,12 +153,19 @@
                 <li>Time spent / engagement and internalizing symptoms — small associations in clinical and community samples. <em>JAMA Pediatrics</em> (2024). PubMed <a href="https://pubmed.ncbi.nlm.nih.gov/38913335/" target="_blank" rel="noopener noreferrer">38913335</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>

@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/potential-of-nap.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -49,13 +51,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Body</p>
-        <h1>The Potential of Nap</h1>
-        <p class="lede">A nap is not a confession of laziness. In fatigue science it is one of the most reliable short-term tools for restoring alertness — used by pilots, astronauts, and shift workers for a reason. The potential is real. So are the rules of use.</p>
-
-        <h2>What the NASA cockpit-rest study actually measured</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Body</p>
+                <h1>The Potential of Nap</h1>
+                <p class="lede">A nap is not a confession of laziness. In fatigue science it is one of the most reliable short-term tools for restoring alertness — used by pilots, astronauts, and shift workers for a reason. The potential is real. So are the rules of use.</p>
+            </header>
+            <div class="article-body">
+                <h2>What the NASA cockpit-rest study actually measured</h2>
         <p>The famous “NASA nap” comes from Mark Rosekind and colleagues’ planned cockpit-rest work on long-haul operations (NASA Technical Memorandum, 1994). Long-haul flying stacks sleep loss, circadian disruption, and irregular schedules — the same fatigue ingredients many knowledge workers pretend are unique to aviation.</p>
         <ul>
             <li><strong>Rest group:</strong> planned <strong>40-minute</strong> rest opportunity during low-workload cruise</li>
@@ -142,12 +147,19 @@
                 <li>NASA briefings on controlled rest: profile of use, challenges, and best practices. <a href="https://ntrs.nasa.gov/citations/20190029257" target="_blank" rel="noopener noreferrer">ntrs.nasa.gov/citations/20190029257</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>

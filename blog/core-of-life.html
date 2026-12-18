@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/core-of-life.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -61,13 +63,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Life</p>
-        <h1>What Is the Core of Life</h1>
-        <p class="lede">Most people chase surface goals — titles, tools, travel, status — and wonder why life still feels unstable. The answer is usually not “more goals.” It is a weak core. The core is not a slogan. It is the small set of systems that keep you able to think, choose, and connect when pressure arrives.</p>
-
-        <h2>Why a core matters</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Life</p>
+                <h1>What Is the Core of Life</h1>
+                <p class="lede">Most people chase surface goals — titles, tools, travel, status — and wonder why life still feels unstable. The answer is usually not “more goals.” It is a weak core. The core is not a slogan. It is the small set of systems that keep you able to think, choose, and connect when pressure arrives.</p>
+            </header>
+            <div class="article-body">
+                <h2>Why a core matters</h2>
         <p>A life without a core is like a building with a beautiful facade and no foundation. From the outside it can look impressive. Under pressure — illness, money stress, loneliness, failure — it shakes.</p>
         <p>Advertising sells the opposite story: buy the badge, become the person. Adult-development research keeps finding a quieter pattern. In the Harvard Study of Adult Development — begun in 1938 — director Robert Waldinger and colleagues report that <strong>good relationships keep people happier and healthier</strong>. Looking back from age 80, relationship satisfaction in midlife (not cholesterol or blood pressure at 50) was the stronger predictor of who was happy and healthy later. Separate reporting from the same research tradition also notes that after basic financial security, more wealth adds surprisingly little to well-being.</p>
         <p>Longevity ethnography around so-called Blue Zones points a similar lifestyle direction: natural movement, purpose, daily stress relief, family closeness, and supportive social circles beside diet. Harvard Health and others note the “Blue Zone” geographic claim is debated as strong science — treat the Power 9 list as broadly consistent health behaviours, not proven magic zones.</p>
@@ -196,12 +201,19 @@
                 <li>Blue Zones “Power 9” behaviors — purpose, movement, stress relief, family, social networks. <a href="https://www.bluezones.com/power-9/" target="_blank" rel="noopener noreferrer">bluezones.com/power-9</a>; Harvard Health overview with scientific caveats. <a href="https://www.harvardhealth.org/healthy-aging-and-longevity/living-in-the-blue-zone" target="_blank" rel="noopener noreferrer">Harvard Health</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>

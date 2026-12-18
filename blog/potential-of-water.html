@@ -16,11 +16,13 @@
     <meta property="og:url" content="https://0xdharanesh.github.io/blog/potential-of-water.html">
     <meta property="og:type" content="article">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="blog.css">
     <link rel="stylesheet" href="article.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 </head>
 
 <body>
+    <div class="read-progress" aria-hidden="true"></div>
     <header class="cd-header">
         <div class="header-wrapper">
             <div class="logo-wrap">
@@ -49,13 +51,16 @@
         </div>
     </div>
 
-    <main>
-        <a class="back" href="./">← Back to Blog</a>
-        <p class="article-meta">Body</p>
-        <h1>The Potential of Water</h1>
-        <p class="lede">Your body is mostly water. Your brain is especially sensitive to fluid balance. That does not mean extreme water loading will make you genius — it means <strong>running dry is an invisible tax on attention and mood</strong>. In a 2011 health-claim opinion, EFSA concluded a cause-and-effect relationship between dietary water intake and <strong>maintenance of normal physical and cognitive functions</strong> (and normal thermoregulation). That is maintenance language — not a claim that more water makes you smarter.</p>
-
-        <h2>What dehydration does to the mind</h2>
+    <main class="article">
+        <div class="article-shell">
+            <header class="article-hero">
+                <a class="back" href="./">← Back to Blog</a>
+                <p class="article-meta">Body</p>
+                <h1>The Potential of Water</h1>
+                <p class="lede">Your body is mostly water. Your brain is especially sensitive to fluid balance. That does not mean extreme water loading will make you genius — it means <strong>running dry is an invisible tax on attention and mood</strong>. In a 2011 health-claim opinion, EFSA concluded a cause-and-effect relationship between dietary water intake and <strong>maintenance of normal physical and cognitive functions</strong> (and normal thermoregulation). That is maintenance language — not a claim that more water makes you smarter.</p>
+            </header>
+            <div class="article-body">
+                <h2>What dehydration does to the mind</h2>
         <p>Reviews in nutrition and neuroscience link hydration status to cognition and affect. A major meta-analysis by Wittbrodt and Millard-Stafford (2018) pooled 33 studies and 280 effect-size estimates:</p>
         <ul>
             <li>Overall cognitive impairment with dehydration was <strong>small but significant</strong> (effect size about −0.21)</li>
@@ -132,12 +137,19 @@
                 <li>Narrative review of hydration and selected health outcomes (cognition, mood). <em>Nutrients</em>. <a href="https://www.mdpi.com/2072-6643/11/1/70" target="_blank" rel="noopener noreferrer">mdpi.com/2072-6643/11/1/70</a></li>
             </ol>
         </section>
+            </div>
+<div class="article-footer">
+            <a class="back" href="./">← All essays</a>
+            <span class="article-footer-note">Research-backed notes</span>
+        </div>
+        </div>
     </main>
 
     <div class="cursor" id="cursor"></div>
     <div class="cursor2" id="cursor2"></div>
     <div class="cursor3" id="cursor3"></div>
     <script src="../assets/js/script.js"></script>
+    <script src="blog.js"></script>
 </body>
 
 </html>
