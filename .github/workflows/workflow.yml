@@ -3,18 +3,90 @@ name: CI
 on:
   push:
     branches:
-      - main  # This triggers the workflow on pushes to the main branch
+      - main
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
-    runs-on: ubuntu-latest  # This sets the environment for the job
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@v4  # This uses the checkout action
-        with:
-          submodules: true  # Ensures submodules are included
-          token: ${{ secrets.GH_PROJECTS_USE_PAT }} # This references the secret you created
+        uses: actions/checkout@v4
 
-      - name: Build your project
-        run: echo "Building the project"  # Replace this with your actual build commands
+      - name: Fetch highlights from Google Drive
+        env:
+          GDRIVE_API_KEY: ${{ secrets.GDRIVE_API_KEY }}
+        run: |
+          python3 - << 'EOF'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          api_key = os.environ.get("GDRIVE_API_KEY", "").strip()
+          if not api_key:
+              print("ERROR: GDRIVE_API_KEY secret is not set.", file=sys.stderr)
+              sys.exit(1)
+
+          def list_drive_files(query):
+              items = []
+              page_token = None
+              while True:
+                  params = {
+                      "q": query,
+                      "fields": "nextPageToken,files(id,name,mimeType,description)",
+                      "pageSize": 100,
+                      "key": api_key,
+                  }
+                  if page_token:
+                      params["pageToken"] = page_token
+                  url = "https://www.googleapis.com/drive/v3/files?" + urllib.parse.urlencode(params)
+                  try:
+                      with urllib.request.urlopen(url, timeout=30) as resp:
+                          data = json.loads(resp.read().decode("utf-8"))
+                  except urllib.error.HTTPError as err:
+                      # Never print the URL (it contains the API key query parameter).
+                      body = err.read().decode("utf-8", errors="replace")
+                      print(f"ERROR: Google Drive API returned HTTP {err.code}: {body}", file=sys.stderr)
+                      sys.exit(1)
+                  items.extend(data.get("files", []))
+                  page_token = data.get("nextPageToken")
+                  if not page_token:
+                      break
+              return sorted(items, key=lambda f: f.get("name", "").lower())
+
+          photos = list_drive_files(
+              "'1U1PiyXsOYeS3BEj58un29f2XMtYb5RhA' in parents and mimeType contains 'image/' and trashed = false"
+          )
+          certificates = list_drive_files(
+              "'1zJPPsZIjU11ZOx7yzGPDKFZXPeGgjHSW' in parents and trashed = false"
+          )
+
+          out_path = os.path.join("assets", "data", "highlights.json")
+          os.makedirs(os.path.dirname(out_path), exist_ok=True)
+          with open(out_path, "w", encoding="utf-8") as f:
+              json.dump({"photos": photos, "certificates": certificates}, f, indent=2)
+              f.write("\n")
+
+          print(f"Fetched {len(photos)} photos and {len(certificates)} certificates.")
+          EOF
+
+      - name: Commit updated highlights data
+        run: |
+          if [ -z "$(git status --porcelain assets/data/highlights.json)" ]; then
+            echo "No changes to highlights.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/highlights.json
+          git commit -m "chore: update highlights data from Google Drive"
+          git push
