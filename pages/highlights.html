@@ -384,35 +384,29 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
 
         <script>
-            const folderIds = {
-                photos: "1U1PiyXsOYeS3BEj58un29f2XMtYb5RhA", // Photos folder ID
-                certificates: "1zJPPsZIjU11ZOx7yzGPDKFZXPeGgjHSW", // Certificates folder ID
-            };
+            let highlightsPromise = null;
 
-            const apiKey = "AIzaSyB8P_hvbRkqHa4ijc8sxD9WSjN1o1kryfs"; // API Key
-
-            async function fetchFiles(url) {
-                try {
-                    const response = await fetch(url);
-                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-
-                    const data = await response.json();
-
-                    // Check if 'files' property exists and is an array
-                    if (!data.files || !Array.isArray(data.files)) {
-                        throw new Error("Invalid response structure: 'files' field is missing.");
-                    }
-
-                    return data.files;
-                } catch (error) {
-                    console.error("Error fetching files:", error.message);
-                    return []; // Return an empty array to avoid further issues
+            function loadHighlights() {
+                if (!highlightsPromise) {
+                    highlightsPromise = fetch("../assets/data/highlights.json")
+                        .then(response => {
+                            if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                            return response.json();
+                        })
+                        .then(data => ({
+                            photos: Array.isArray(data.photos) ? data.photos : [],
+                            certificates: Array.isArray(data.certificates) ? data.certificates : [],
+                        }))
+                        .catch(error => {
+                            console.error("Error loading highlights:", error.message);
+                            return { photos: [], certificates: [] };
+                        });
                 }
+                return highlightsPromise;
             }
 
             async function displayGallery() {
-                const url = `https://www.googleapis.com/drive/v3/files?q='${folderIds.photos}'+in+parents+and+mimeType+contains+'image/'&fields=files(id,name,mimeType,description)&key=${apiKey}`;
-                const files = await fetchFiles(url);
+                const { photos: files } = await loadHighlights();
                 const galleryDiv = document.getElementById("gallery");
 
                 if (files.length === 0) {
@@ -420,7 +414,12 @@
                     return;
                 }
 
-                const images = files.filter(file => file.mimeType.startsWith("image/"));
+                const images = files.filter(file => file.mimeType && file.mimeType.startsWith("image/"));
+                if (images.length === 0) {
+                    galleryDiv.innerHTML = "<p>No photos found.</p>";
+                    return;
+                }
+
                 const rows = [];
 
                 for (let i = 0; i < images.length; i += 3) {
@@ -454,8 +453,7 @@
             }
 
             async function displayCertificates() {
-                const url = `https://www.googleapis.com/drive/v3/files?q='${folderIds.certificates}'+in+parents&fields=files(id,name,mimeType,description)&key=${apiKey}`;
-                const files = await fetchFiles(url);
+                const { certificates: files } = await loadHighlights();
                 const certificateListDiv = document.getElementById("certificateList");
                 const prevButton = document.getElementById("prevPage");
                 const nextButton = document.getElementById("nextPage");
@@ -489,6 +487,11 @@
                         certificateItems.push(certificateContainer);
                     }
                 });
+
+                if (certificateItems.length === 0) {
+                    certificateListDiv.innerHTML = "<p>No certificates found.</p>";
+                    return;
+                }
 
                 function updateDisplay() {
                     certificateListDiv.innerHTML = "";
