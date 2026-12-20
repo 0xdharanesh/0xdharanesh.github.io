@@ -1,4 +1,168 @@
 {
-  "photos": [],
-  "certificates": []
+  "photos": [
+    {
+      "mimeType": "image/jpeg",
+      "id": "16UImdAFU93QoCutey4wFrgUNo332njDj",
+      "name": "DOTE-award.jpg",
+      "description": "Receive an award from DOTE"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "id": "12-3YSJUl19GEZnRVnBpDSWwRWO82IypI",
+      "name": "IMG-20230410-WA0052.jpg",
+      "description": "Awards i got on the Aunnal day"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "id": "1Y7cVCMhnztGFHp4oRx9Mvz7wmy1WwIu3",
+      "name": "IMG-20231101-WA0027.jpg",
+      "description": "Graduation day pic"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "id": "17OvLm7ZnW9pgqq7p4y95VNyeCswuljSY",
+      "name": "news-paper.jpg",
+      "description": "Came on newspaper at 2023"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "id": "18LM0GsCCu9qHDMfd2QQjGSJn-GX0zk7I",
+      "name": "PXL_20231101_113701829.PORTRAIT.ORIGINAL.jpg",
+      "description": "Graduation"
+    }
+  ],
+  "certificates": [
+    {
+      "mimeType": "application/pdf",
+      "id": "1JpNnfWPSCZmsSfTRtPK3__7xADQfAsD1",
+      "name": "1jjEx9.pdf",
+      "description": "HTML CSS JS with Devtown"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1jRVUwB5eAF9chOLor7HrMf1IDZdI-cgJ",
+      "name": "2rvVMa.pdf",
+      "description": "HTML CSS JS with Devtown"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1jg93Rr0c8oGjidRdZw5EOHSHIyKLaQWy",
+      "name": "46536967401769.pdf",
+      "description": "Certificate of appreciation || Tech For Good from Openweaver"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1HNnRxwq3OJL8OW_kX2EvBFsYu8fFeouL",
+      "name": "ARVR FDP - Polytechnique_Certificate.pdf",
+      "description": "AVR FDP with naan mudhalvan"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1pXO9IphuUBFOriyUU6_NleLo0NER0leg",
+      "name": "cyberkrypts_pentest.pdf",
+      "description": "Web Pentesting with cyber Krypts"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1evITPQ3dUGQsWKziFKhdzC5b_Qhlcv1U",
+      "name": "cybrary-cert-welcome-to-the-network-engineer-career-path.pdf",
+      "description": "Network engineering on Cybrary"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1o9WNPXQ4bilJ6Y9acRuqH1HOekzCoyLN",
+      "name": "DHARANESH V.pdf",
+      "description": "Embedded  workshop with IIES"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "12HVexX3g-WWMKiKstKDQGQeTKts2T-yS",
+      "name": "DHARANESH-V-Certificate.pdf",
+      "description": "C Training with IIT Bombay"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1wMzg_3DlY5iFaKOjY4c4zbt-o2dZXtQX",
+      "name": "downloadfile.pdf",
+      "description": "JS on Sololearn"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1A1YgQz4FVl-WSlgQvV6fCJNOk-b_PD-2",
+      "name": "editn_1967119583.pdf",
+      "description": "Student Entrepreneurship programme from TN EDAII"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1uHn2SXox9egbpz22l35cftU9urRZ3HwG",
+      "name": "internship certificate.pdf",
+      "description": "Intern with Taramsys"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1qHlWOYrCympJdqamFJpV4B8uxTXIkdxE",
+      "name": "PS-ESD2-2022-0340.pdf",
+      "description": "Embedded & IoT with Pantech"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "10_kRuan11y81f7QvO90o70VhW6bO4d_X",
+      "name": "UC-29187184-42d5-446d-ae59-b4a170423684.pdf",
+      "description": "Statistics for CS on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1M2Su1oopLkGz3F6xJJ1_FB1ttnIr9j6I",
+      "name": "UC-63558c8d-ebd1-49bc-ade2-18bbeba9193e (1).pdf",
+      "description": "Linux OS on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1w8nWFmF6JgBZyz2-dO8wQWHqRcndzdZJ",
+      "name": "UC-8b78c8a6-ff9d-4f5b-b579-d9f5d691afe5.pdf",
+      "description": "Cybersecurity on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1ku9YXd8Ww8j-yqAHjPM_hc55Aqumvekn",
+      "name": "UC-9269cbaa-d00e-4aa3-a739-425d19d32fb4.pdf",
+      "description": "HTML on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1DjHEH62s0iL2dKrmcoaK96QfDYLm5snM",
+      "name": "UC-957e1d91-4941-4eec-80fe-302651a31125.pdf",
+      "description": "Shellcode on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1TrJpoFKWMk7UjTW3iYye9ghPIZu-oFWb",
+      "name": "UC-b3a0655d-78c6-4208-861a-907253357e10.pdf",
+      "description": "Python3 on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1sgx5yYcGQCvoM3op2tYY0R4lyX3Q2Lv2",
+      "name": "UC-c329a11b-bfb7-498c-9379-9e7ea34956b4.pdf",
+      "description": "HTML on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1_F4hniHsFv4VhkdUfgiAco2hg5GYkPB6",
+      "name": "UC-f3dd7f09-d7f5-4a8e-b4ad-1050e4f8f9dd.pdf",
+      "description": "SEO on Udemy"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "11NGSr7XLb8n0KSSZojAIpuCtA3f3gB3r",
+      "name": "V Dharanesh_114408.pdf",
+      "description": "PLC course from NSDC"
+    },
+    {
+      "mimeType": "application/pdf",
+      "id": "1qfLYtMvKN9E599Uljzaoiuu8iN4MHHnW",
+      "name": "Z11ca7g.pdf",
+      "description": "Certificate of Appreciation from Devtown"
+    }
+  ]
 }
